@@ -1,36 +1,66 @@
-👋 Hi, I'm Amanuel Tesfamichael
+# 👋 Hi, I'm Amanuel Tesfamichael
 
-💻 4th-Year Computer Science & Engineering Student
-Full-Stack Developer | AI and Automation Enthusiast | Open-Source Learner
-🚀 What I Do
-I design and build intelligent and scalable systems using software engineering, automation, and AI.
-I enjoy solving real-world problems using clean code, API integrations, and workflow automation.
+🎓 **Computer Science and Engineering Graduate | GPA: 3.75/4.00**
 
-🧠 Tech Stack and Tools
+💻 **Software Developer | AI & Machine Learning Enthusiast | Automation Developer**
 
-Core Skills:
+I'm a Computer Science and Engineering graduate passionate about building practical software solutions, exploring artificial intelligence, and developing automation systems. My interests span software engineering, web development, machine learning, and natural language processing (NLP).
 
-MERN Stack: MongoDB, Express.js, React, Node.js
-Automation and AI: n8n, OpenAI API, REST APIs, Webhooks
-Programming: JavaScript, Python, C++
-Tools and Platforms: Git, Docker, Linux, CI/CD, Cloud (basic level)
+I enjoy turning ideas into functional applications, solving real-world problems through programming, and continuously expanding my technical knowledge.
 
-🛠 Featured Projects
+## 🧠 Tech Stack & Tools
 
-AI-Powered Automation System
-Automated workflows and AI-based decision-making using n8n and OpenAI API
-Tech: n8n, OpenAI API, REST APIs, JavaScript
+**Programming Languages**
+- JavaScript
+- Python
+- C++
+- Java
 
-Smart Portfolio Website
-Personal responsive portfolio built using reusable React components and Tailwind CSS
-Tech: React, Tailwind CSS
+**Web Development**
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- HTML5 & CSS3
 
-Real-Time Chat Application
-Secure chat platform with user authentication and live messaging
-Tech: MERN Stack, WebSockets, JWT
+**AI, Machine Learning & Automation**
+- Machine Learning
+- Natural Language Processing (NLP)
+- n8n Workflow Automation
+- OpenAI API
+- REST APIs & Webhooks
 
+**Tools & Platforms**
+- Git & GitHub
+- Linux
+- Docker
+- VS Code
 
-📫 Contact Information
-Email: amanueltesfay0305@gmail.com
-LinkedIn: https://www.linkedin.com/in/amanuel-tesfamichael-83874a346
-GitHub: https://github.com/AmanuelT-tech
+## 🛠️ Featured Projects
+
+**1. AI-Driven Customer Support Automation**
+An AI-powered customer support solution that uses automated workflows and document-based knowledge retrieval to assist users with customer inquiries.
+
+*Technologies:* n8n, Ollama, Telegram API, REST APIs
+
+**2. Smart Portfolio Website**
+A responsive personal portfolio showcasing projects, technical skills, and professional background using modern frontend technologies.
+
+*Technologies:* React.js, JavaScript, Tailwind CSS
+
+**3. Real-Time Chat Application**
+A web-based communication platform featuring user authentication and real-time messaging functionality.
+
+*Technologies:* MongoDB, Express.js, React.js, Node.js, WebSockets, JWT
+
+## 🎯 Current Interests
+- Artificial Intelligence & Machine Learning
+- Natural Language Processing
+- Software Engineering
+- Full-Stack Web Development
+- Intelligent Automation
+- Open-Source Software
+
+## 🤝 Let's Connect
+
+I'm always interested in learning, collaborating on meaningful projects, and connecting with developers and technology enthusiasts.
